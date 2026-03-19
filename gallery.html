@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Gallery</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<section style="background:white; color:black; margin:20px; border-radius:10px; padding:20px;">
+<section class="gallery">
+
+    <h2>My Photo Collection</h2>
+    <p>Here are some of my favorite moments and interests.</p>
+
+<div class="grid">
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1493244040629-496f6d136cc3" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df" onclick="openImage(this.src)">
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" onclick="openImage(this.src)">
+</div>
+  <!-- Popup Image -->
+<div id="popup" onclick="closeImage()">
+  <img id="popup-img">
+
+<script>
+  function openImage(src) {
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popup-img").src = src;
+  }
+  
+  function closeImage() {
+    document.getElementById("popup").style.display = "none";
+  }
+</script>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Anshika | all Rights Reserved</p>
+</footer>
+
+</body>
+</html>
